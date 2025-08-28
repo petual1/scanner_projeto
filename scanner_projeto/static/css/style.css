@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; display: flex; justify-content: center; }
+.container { max-width: 1000px; width: 100%; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+h1 { text-align: center; color: #333; }
+.upload-section { text-align: center; margin-bottom: 20px; border: 2px dashed #ccc; padding: 30px; border-radius: 8px; }
+input[type="file"] { display: none; }
+.upload-label { cursor: pointer; background-color: #007bff; color: white; padding: 10px 20px; border-radius: 5px; font-size: 16px; }
+.upload-label:hover { background-color: #0056b3; }
+.scan-btn { display: block; width: 100%; padding: 12px; font-size: 18px; background-color: #28a745; color: white; border: none; border-radius: 5px; margin-top: 20px; cursor: pointer; display: none; }
+.scan-btn:hover { background-color: #218838; }
+.results { display: flex; justify-content: space-around; flex-wrap: wrap; margin-top: 20px; gap: 20px; }
+.image-box, .text-box { flex: 1; min-width: 300px; }
+h2 { color: #555; border-bottom: 2px solid #eee; padding-bottom: 5px; }
+img { max-width: 100%; border-radius: 5px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); display: block; }
+#result-text { white-space: pre-wrap; background-color: #f8f9fa; border: 1px solid #ddd; padding: 15px; border-radius: 5px; min-height: 200px; font-family: monospace; }
+#loader { text-align: center; display: none; margin-top: 20px; }

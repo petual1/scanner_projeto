@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scanner de Documentos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Scan de Documentos</h1>
+        <div class="upload-section">
+            <label for="file-upload" class="upload-label">Escolher Imagem</label>
+            <input id="file-upload" type="file" accept="image/*">
+            <button id="scan-btn" class="scan-btn">Digitalizar Documento</button>
+        </div>
+        <div id="loader"><p>Processando, por favor aguarde...</p></div>
+        <div class="results" id="results-container" style="display:none;">
+            <div class="image-box">
+                <h2>Original</h2>
+                <img id="original-image" src="" alt="Imagem Original">
+            </div>
+            <div class="image-box">
+                <h2>Digitalizado</h2>
+                <img id="scanned-image" src="" alt="Imagem Digitalizada">
+            </div>
+        </div>
+        <div class="text-box" id="text-container" style="display:none;">
+            <h2>Texto Extraído (OCR)</h2>
+            <pre id="result-text"></pre>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</body>
+</html>
